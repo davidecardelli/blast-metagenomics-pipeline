@@ -1,6 +1,6 @@
 # BLAST Metagenomics Pipeline
 
-A shell and Python pipeline for metagenomic read processing, host-read removal, BLAST nucleotide classification, and viral read extraction. The pipeline processes FASTQ samples through chunking, quality trimming, Bowtie2 host filtering, length filtering, BLASTn, taxonomy mapping, and parallel XML analysis.
+A shell and Python pipeline for clinical metagenomic read processing, host-read removal, BLAST nucleotide classification, and viral read extraction. Developed and validated for the identification of viral pathogens in cerebrospinal fluid (CSF) samples from patients with suspected meningoencephalitis, the pipeline processes FASTQ samples through chunking, quality trimming, Bowtie2 host filtering, length filtering, BLASTn, taxonomy mapping, and parallel XML analysis.
 
 ## Overview
 
@@ -43,11 +43,11 @@ The Python analysis code uses only the Python standard library:
 
 Prepare the following:
 
-- Bowtie2 host-genome index
-- NCBI BLAST nucleotide database
-- Viral and bacterial accession-to-taxid mapping files
-- Viral and bacterial taxid-name/lineage mapping files
-- Trimmomatic adapter FASTA
+- Bowtie2 host-genome index (e.g., GRCh38/hg38 human reference genome)
+- NCBI BLAST nucleotide database (e.g., nt or viral RefSeq/RVDB)
+- Viral and bacterial accession-to-taxid mapping files (derived from official NCBI Taxonomy dumps, e.g., nucl_gb.accession2taxid.gz)
+- Viral and bacterial taxid-name/lineage mapping files (derived from NCBI Taxonomy new_taxdump.tar.gz)
+- Trimmomatic adapter FASTA (e.g., TruSeq3-SE.fa)
 - Trimmomatic JAR
 
 ## Project Structure
