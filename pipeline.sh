@@ -166,7 +166,7 @@ end_step
 
 ####### 8. PYTHON #######
 start_step "8. PYTHON ANALYSIS"
-python3 "$PATH_PYTHON_FILE" "$BLASTED" "$RESUME" "$VIRALREADS" "$SPLITTED" "$NCPUS_PYTHON"
+python3 "$PATH_PYTHON_FILE"
 end_step
 
 echo "=== PIPELINE FINISHED: $(date '+%H:%M:%S') - total time: $(format_time $(( $(date +%s) - PIPELINE_START ))) ==="
