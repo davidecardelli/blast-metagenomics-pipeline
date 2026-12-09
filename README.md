@@ -1,6 +1,6 @@
 # BLAST Metagenomics Pipeline
 
-A shell and Python pipeline for clinical metagenomic read processing, host-read removal, BLAST nucleotide classification, and viral read extraction. Developed and validated for the identification of viral pathogens in cerebrospinal fluid (CSF) samples from patients with suspected meningoencephalitis, the pipeline processes FASTQ samples through chunking, quality trimming, Bowtie2 host filtering, length filtering, BLASTn, taxonomy mapping, and parallel XML analysis.
+A shell and Python pipeline for metagenomic read processing, host-read removal, BLAST nucleotide classification, and viral read extraction.
 
 ## Overview
 
