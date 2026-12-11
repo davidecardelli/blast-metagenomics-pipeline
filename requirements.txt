@@ -1,0 +1,6 @@
+# Python dependencies for the .py files in this project
+#
+# No third-party Python packages are required. All imports use the Python standard library:
+# glob, multiprocessing, os, sys, xml.etree.ElementTree
+#
+# Required Python version: Python 3.8 or newer
